@@ -1,1 +1,1 @@
-#Header 1,## Welcome to the Kabiir-Bare Page wiki!
+# 1,## Welcome to the Kabiir-Bare Page wiki!
