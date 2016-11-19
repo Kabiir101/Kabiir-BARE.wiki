@@ -1,0 +1,1 @@
+# Hal abuur hadaad tahay waa inaad haybad leedahay.
